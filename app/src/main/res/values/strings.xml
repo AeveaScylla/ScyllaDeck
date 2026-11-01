@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ScyllaDeck</string>
+    <string name="app_tagline">Manage your Stremio add-ons</string>
+    <string name="app_description">ScyllaDeck is a Stremio add-on manager for Android. Reorder your add-ons, turn them off without losing their place, install from manifests or share links, restore backups, and keep a local list of add-ons under your control.</string>
+</resources>
